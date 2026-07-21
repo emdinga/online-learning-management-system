@@ -1,10 +1,11 @@
-FROM ghcr.io/cirruslabs/flutter:3.44.7 AS build
+FROM ghcr.io/cirruslabs/flutter:stable AS build
 
 WORKDIR /app
 
 COPY . .
 
 RUN flutter pub get
+
 RUN flutter build web --release
 
 FROM nginx:alpine
