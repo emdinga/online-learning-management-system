@@ -12,9 +12,7 @@ class AppConstants {
   static const String videosEndpoint = '/videos';
   static const String assignmentsEndpoint = '/assignments';
 
-  // DB connection
-  static const String supabaseUrl = 'https://oqeowyoowcxyylopebny.supabase.co';
-  static const String supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9xZW93eW9vd2N4eXlsb3BlYm55Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI5OTc2MzgsImV4cCI6MjA5ODU3MzYzOH0.QaI0pp5IWZMOQibRT1YejO1rTjklIb9AUr0CChL5G-k';
+  
 
   // Storage Keys
   static const String tokenKey = 'auth_token';
@@ -24,4 +22,10 @@ class AppConstants {
   // Timeouts
   static const Duration apiTimeout = Duration(seconds: 30);
   static const Duration cacheDuration = Duration(hours: 1);
+
+  static const supabaseUrl =
+    String.fromEnvironment('SUPABASE_URL');
+
+  static const supabaseAnonKey =
+    String.fromEnvironment('SUPABASE_ANON_KEY');
 }
